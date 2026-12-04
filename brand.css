@@ -1,0 +1,18 @@
+:root{--bg:#051f40;--bg2:#08305f;--c1:#01b4c9;--c2:#0a86b0;--c3:#6ae8f4;--tx:#eef6fb;--mu:#a3bdd0}
+.cursor.big{background:#01b4c933}
+.nav.solid{background:#051f40e6}
+.logo{gap:10px}
+.logo-img{height:46px;width:46px;object-fit:contain;background:#fff;border-radius:12px;padding:3px;box-shadow:0 4px 18px #01b4c944}
+.logo b{color:var(--c1)}
+.tag{border-color:#01b4c966}
+.btn{box-shadow:0 10px 30px #01b4c944}
+.btn:hover{box-shadow:0 14px 40px #01b4c977}
+.btn.ghost{border-color:#01b4c9aa}
+.card{background:linear-gradient(160deg,#0a3568,#072a55)}
+.step{border-color:#01b4c966}
+input,textarea{border-color:#1a4a7e}
+input:focus,textarea:focus{box-shadow:0 0 0 3px #01b4c933}
+.hero-logo{width:clamp(150px,22vw,230px);height:auto;background:#fff;border-radius:28px;padding:10px;margin:0 auto 26px;display:block;box-shadow:0 20px 60px #01b4c955;animation:float 7s ease-in-out infinite}
+.o2{background:#0a86b0}
+.o3{background:#6ae8f4}
+.word:nth-child(3n){background:linear-gradient(90deg,#01b4c9,#6ae8f4);-webkit-background-clip:text;background-clip:text;color:transparent}
