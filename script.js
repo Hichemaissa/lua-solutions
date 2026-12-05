@@ -47,25 +47,31 @@ $$('.magnetic').forEach(b=>{
   b.addEventListener('mouseleave',()=>b.style.transform='');
 });
 
-const cv=$('#bg'),cx=cv.getContext('2d');let W,H,P=[];
-function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;P=Array.from({length:Math.min(70,W/18)|0},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5}))}
-size();addEventListener('resize',size);
-(function draw(){
-  cx.clearRect(0,0,W,H);
-  P.forEach((p,i)=>{
-    p.x+=p.vx;p.y+=p.vy;
-    if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
-    cx.fillStyle='#6c8cff';cx.beginPath();cx.arc(p.x,p.y,1.8,0,7);cx.fill();
-    for(let j=i+1;j<P.length;j++){
-      const q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);
-      if(d<120){cx.strokeStyle=`rgba(108,140,255,${.25*(1-d/120)})`;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}
-    }
-  });
-  requestAnimationFrame(draw);
-})();
+const cv=$('#bg');
+if(cv){
+  const cx=cv.getContext('2d');let W,H,P=[];
+  function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;P=Array.from({length:Math.min(70,W/18)|0},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5}))}
+  size();addEventListener('resize',size);
+  (function draw(){
+    cx.clearRect(0,0,W,H);
+    P.forEach((p,i)=>{
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+      cx.fillStyle='#01b4c9';cx.beginPath();cx.arc(p.x,p.y,1.8,0,7);cx.fill();
+      for(let j=i+1;j<P.length;j++){
+        const q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);
+        if(d<120){cx.strokeStyle=`rgba(1,180,201,${.25*(1-d/120)})`;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}
+      }
+    });
+    requestAnimationFrame(draw);
+  })();
+}
 
-$('#form').addEventListener('submit',e=>{
-  e.preventDefault();
-  $('#msg').textContent='شكرًا! وصلتنا رسالتك وسنتواصل معك قريبًا.';
-  e.target.reset();
-});
+const form=$('#form');
+if(form){
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    $('#msg').textContent='شكرًا! وصلتنا رسالتك وسنتواصل معك قريبًا.';
+    e.target.reset();
+  });
+}
