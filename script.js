@@ -1,6 +1,20 @@
 const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
 $('#year').textContent=new Date().getFullYear();
 
+(function(){
+  const bar=$('#nav'),menu=$('nav',bar);
+  const btn=document.createElement('button');
+  btn.className='dots';btn.type='button';
+  btn.setAttribute('aria-label','القائمة');btn.setAttribute('aria-expanded','false');
+  btn.innerHTML='<i></i><i></i><i></i>';
+  bar.appendChild(btn);
+  btn.addEventListener('click',e=>{
+    e.stopPropagation();
+    btn.setAttribute('aria-expanded',menu.classList.toggle('open'));
+  });
+  document.addEventListener('click',()=>{menu.classList.remove('open');btn.setAttribute('aria-expanded','false')});
+})();
+
 $$('.split').forEach(h=>{
   h.innerHTML=h.dataset.text.split(' ').map((w,i)=>`<span class="word" style="animation-delay:${i*0.12+0.2}s">${w}</span>`).join(' ');
 });
