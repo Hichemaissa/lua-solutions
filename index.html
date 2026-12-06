@@ -1,91 +1,81 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang='ar' dir='rtl'>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>L'Ouest Solutions | حلول رقمية وموشن غرافيك</title>
-<meta name="description" content="L'Ouest Solutions: تطوير مواقع وبرمجيات، تصميم تغليف وهوية بصرية، وموشن غرافيك احترافي.">
-<meta name="theme-color" content="#051f40">
-<link rel="icon" href="926504224_122144597883232852_2342083438641345270_n.jpg">
-<link rel="stylesheet" href="style.css?v=3">
-<link rel="stylesheet" href="brand.css?v=3">
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>L'Ouest Solutions | حلول رقمية وتصميم وموشن غرافيك</title>
+<meta name='description' content='استوديو جزائري لتطوير المواقع والبرمجيات، تصميم التغليف والهوية البصرية، وموشن غرافيك.'>
+<meta name='theme-color' content='#04162f'>
+<link rel='icon' href='926504224_122144597883232852_2342083438641345270_n.jpg'>
+<link rel='stylesheet' href='site.css?v=4'>
 </head>
 <body>
-<div class="progress" id="progress"></div>
-<div class="cursor" id="cursor"></div>
+<header class='top' id='top'><div class='wrap bar'>
+<a class='brand' href='index.html'><img src='926504224_122144597883232852_2342083438641345270_n.jpg' alt='شعار الشركة'>L'Ouest<b>Solutions</b></a>
+<nav class='links' id='links'><a href='index.html' class='on'>الرئيسية</a><a href='programming.html'>البرمجة</a><a href='graphic-design.html'>الجرافيك ديزاين</a><a href='#contact'>تواصل</a></nav>
+<a class='btn hide-m' href='#contact'>ابدأ مشروعك</a>
+<button class='burger' id='burger' aria-label='القائمة' aria-expanded='false'><i></i><i></i><i></i></button>
+</div></header>
 
-<header class="nav" id="nav">
-  <a class="logo" href="index.html"><img class="logo-img" src="926504224_122144597883232852_2342083438641345270_n.jpg" alt="شعار L'Ouest Solutions">L'Ouest<b>Solutions</b></a>
-  <button class="dots" type="button" aria-label="القائمة" onclick="event.stopPropagation();document.querySelector('#nav nav').classList.toggle('open')"><i></i><i></i><i></i></button>
-  <nav>
-    <a href="index.html" class="active">الرئيسية</a>
-    <a href="programming.html">البرمجة</a>
-    <a href="graphic-design.html">الجرافيك ديزاين</a>
-  </nav>
-</header>
+<section class='hero'><div class='wrap'>
+<div>
+<span class='eyebrow rv'>استوديو حلول رقمية • الجزائر</span>
+<h1 class='rv'>نبني <em>حضورك الرقمي</em> بتصميم يلفت الأنظار</h1>
+<p class='lead rv'>مواقع وبرمجيات، تصميم تغليف وهوية بصرية، وموشن غرافيك. كل مشروع يُبنى بعناية من الفكرة حتى الإطلاق.</p>
+<div class='row rv'><a class='btn' href='#contact'>ابدأ مشروعك</a><a class='btn line' href='#services'>اكتشف خدماتنا</a></div>
+</div>
+<div class='visual rv'><div class='ring'></div><div class='ring r2'></div><img class='core' src='926504224_122144597883232852_2342083438641345270_n.jpg' alt='شعار L Ouest Solutions'><span class='chip c1'>مواقع ويب</span><span class='chip c2'>تغليف وهوية</span><span class='chip c3'>موشن غرافيك</span></div>
+</div></section>
 
-<section class="hero" id="top">
-  <canvas id="bg"></canvas>
-  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
-  <div class="hero-content">
-    <span class="tag reveal">استوديو حلول رقمية • الجزائر</span>
-    <h1 class="split" data-text="نحوّل أفكارك إلى تجارب تتحرك وتبهر"></h1>
-    <p class="reveal">مواقع، برمجيات، تصميم تغليف وموشن غرافيك. كل مشروع يُبنى بعناية من الفكرة حتى الإطلاق.</p>
-    <div class="cta reveal">
-      <a class="btn magnetic" href="#contact">ابدأ مشروعك</a>
-      <a class="btn ghost magnetic" href="#sections">اكتشف أقسامنا</a>
-    </div>
-  </div>
-  <div class="scroll"><i></i></div>
-</section>
+<div class='strip'><div><span>مواقع ويب</span><span>✦</span><span>برمجيات مخصصة</span><span>✦</span><span>أتمتة</span><span>✦</span><span>تصميم تغليف</span><span>✦</span><span>هوية بصرية</span><span>✦</span><span>موشن غرافيك</span><span>✦</span><span>مواقع ويب</span><span>✦</span><span>برمجيات مخصصة</span><span>✦</span><span>أتمتة</span><span>✦</span><span>تصميم تغليف</span><span>✦</span><span>هوية بصرية</span><span>✦</span><span>موشن غرافيك</span><span>✦</span></div></div>
 
-<div class="marquee"><div class="track">
-  <span>مواقع ويب</span><span>✦</span><span>موشن غرافيك</span><span>✦</span><span>تصميم تغليف</span><span>✦</span><span>هوية بصرية</span><span>✦</span><span>أتمتة</span><span>✦</span>
-  <span>مواقع ويب</span><span>✦</span><span>موشن غرافيك</span><span>✦</span><span>تصميم تغليف</span><span>✦</span><span>هوية بصرية</span><span>✦</span><span>أتمتة</span><span>✦</span>
-</div></div>
+<section class='sec' id='services'><div class='wrap'>
+<div class='head rv'><span class='kicker'>خدماتنا</span><h2>كل ما يحتاجه مشروعك في مكان واحد</h2><p>قسمان رئيسيان يغطيان الجانب التقني والجانب البصري لعلامتك.</p></div>
+<div class='bento'>
+<a class='tile big rv' href='programming.html'><span class='ic'>&lt;/&gt;</span><h3>تطوير المواقع</h3><p>مواقع سريعة ومتجاوبة مع كل الشاشات وتدعم العربية بالكامل.</p><span class='go'>اكتشف قسم البرمجة ←</span></a>
+<a class='tile rv' href='graphic-design.html'><span class='ic'>▣</span><h3>تصميم التغليف</h3><p>علب وتغليف جاهز للطباعة.</p><span class='go'>التفاصيل ←</span></a>
+<a class='tile rv' href='graphic-design.html'><span class='ic'>✺</span><h3>الهوية البصرية</h3><p>شعار وألوان وخطوط متناسقة.</p><span class='go'>التفاصيل ←</span></a>
+<a class='tile rv' href='graphic-design.html'><span class='ic'>▶</span><h3>موشن غرافيك</h3><p>فيديوهات متحركة تشرح فكرتك.</p><span class='go'>التفاصيل ←</span></a>
+<a class='tile rv' href='programming.html'><span class='ic'>⚡</span><h3>الأتمتة والبرمجيات</h3><p>أدوات مخصصة وربط للمهام المتكررة.</p><span class='go'>التفاصيل ←</span></a>
+</div></div></section>
 
-<section class="section" id="sections">
-  <h2 class="reveal">أقسامنا</h2>
-  <p class="sub reveal">اختر القسم الذي يناسب مشروعك.</p>
-  <div class="grid two">
-    <a class="card reveal tilt" href="programming.html"><div class="ico">&lt;/&gt;</div><h3>قسم البرمجة</h3><p>مواقع ويب، برمجيات وأتمتة.</p><span class="more">اكتشف القسم ←</span></a>
-    <a class="card reveal tilt" href="graphic-design.html"><div class="ico">✺</div><h3>قسم الجرافيك ديزاين</h3><p>تصميم تغليف، هوية بصرية وموشن غرافيك.</p><span class="more">اكتشف القسم ←</span></a>
-  </div>
-</section>
+<section class='sec paper'><div class='wrap'>
+<div class='head rv'><span class='kicker'>لماذا نحن</span><h2>تصميم وتقنية تحت سقف واحد</h2></div>
+<div class='why'>
+<div class='rv'><b>01</b><h3>من الفكرة إلى الإطلاق</h3><p>نرافقك في كل المراحل دون أن تنتقل بين عدة جهات.</p></div>
+<div class='rv'><b>02</b><h3>جاهز للطباعة والنشر</h3><p>ملفات منظمة بمعايير احترافية تناسب المطبعة والشاشة.</p></div>
+<div class='rv'><b>03</b><h3>عربي أولاً</h3><p>واجهات من اليمين إلى اليسار وخطوط عربية واضحة.</p></div>
+</div></div></section>
 
-<section class="section alt" id="stats">
-  <div class="stats">
-    <div class="reveal"><strong data-count="120">0</strong><span>مشروع منجز</span></div>
-    <div class="reveal"><strong data-count="60">0</strong><span>عميل سعيد</span></div>
-    <div class="reveal"><strong data-count="5">0</strong><span>سنوات خبرة</span></div>
-    <div class="reveal"><strong data-count="99">0</strong><span>% رضا العملاء</span></div>
-  </div>
-</section>
+<section class='sec' id='process'><div class='wrap'>
+<div class='head rv'><span class='kicker'>طريقة العمل</span><h2>أربع خطوات واضحة</h2></div>
+<div class='steps'>
+<div class='step rv'><b>01</b><h3>الفهم</h3><p>نستمع إلى فكرتك وأهدافك.</p></div>
+<div class='step rv'><b>02</b><h3>التصميم</h3><p>نرسم النموذج الأول ونعرضه عليك.</p></div>
+<div class='step rv'><b>03</b><h3>البناء</h3><p>نطوّر وننفّذ ونضيف الحركة.</p></div>
+<div class='step rv'><b>04</b><h3>الإطلاق</h3><p>ننشر المشروع ونتابعه معك.</p></div>
+</div></div></section>
 
-<section class="section" id="process">
-  <h2 class="reveal">طريقة العمل</h2>
-  <div class="steps">
-    <div class="step reveal"><b>01</b><h3>الفهم</h3><p>نستمع إلى فكرتك وأهدافك.</p></div>
-    <div class="step reveal"><b>02</b><h3>التصميم</h3><p>نرسم النموذج الأول ونعرضه عليك.</p></div>
-    <div class="step reveal"><b>03</b><h3>البناء</h3><p>نطوّر وننفّذ ونضيف الحركة.</p></div>
-    <div class="step reveal"><b>04</b><h3>الإطلاق</h3><p>ننشر المشروع ونتابعه معك.</p></div>
-  </div>
-</section>
+<section class='sec paper' id='faq'><div class='wrap'>
+<div class='head rv'><span class='kicker'>أسئلة شائعة</span><h2>قبل أن تبدأ</h2></div>
+<div class='faq'>
+<details class='rv'><summary>ما الخدمات التي تقدمونها؟</summary><p>تطوير المواقع والبرمجيات والأتمتة، وتصميم التغليف والهوية البصرية وموشن غرافيك.</p></details>
+<details class='rv'><summary>كيف أبدأ مشروعي معكم؟</summary><p>اكتب لنا فكرتك من نموذج التواصل أسفل الصفحة، وسنعود إليك لتحديد النطاق والخطوات.</p></details>
+<details class='rv'><summary>هل التصاميم جاهزة للطباعة؟</summary><p>نعم، يُسلَّم تصميم التغليف بملفات منظمة مناسبة للطباعة.</p></details>
+</div></div></section>
 
-<section class="section alt" id="contact">
-  <h2 class="reveal">لنبدأ معًا</h2>
-  <form id="form" class="reveal">
-    <input type="text" placeholder="الاسم" required>
-    <input type="email" placeholder="البريد الإلكتروني" required>
-    <textarea rows="4" placeholder="حدثنا عن مشروعك" required></textarea>
-    <button class="btn magnetic" type="submit">إرسال الرسالة</button>
-    <p id="msg"></p>
-  </form>
-</section>
+<section class='sec' id='contact'><div class='wrap contact'>
+<div class='rv'><span class='kicker'>تواصل</span><h2>لنبدأ مشروعك معًا</h2><p class='lead'>حدثنا عن فكرتك وسنساعدك على تحويلها إلى واقع.</p><ul class='list'><li>رد واضح على طلبك</li><li>تحديد النطاق والخطوات</li><li>تنفيذ منظم حتى التسليم</li></ul></div>
+<form id='form' class='rv'>
+<input type='text' name='n' placeholder='الاسم' required>
+<input type='email' name='e' placeholder='البريد الإلكتروني' required>
+<textarea name='m' rows='5' placeholder='حدثنا عن مشروعك' required></textarea>
+<button class='btn' type='submit'>إرسال الرسالة</button>
+<p id='msg'></p>
+</form>
+</div></section>
 
-<footer>
-  <p>© <span id="year"></span> L'Ouest Solutions. جميع الحقوق محفوظة.</p>
-</footer>
-<script src="script.js?v=3"></script>
+<footer><div class='wrap'><p>© <span id='y'></span> L'Ouest Solutions. جميع الحقوق محفوظة.</p><nav><a href='index.html'>الرئيسية</a><a href='programming.html'>البرمجة</a><a href='graphic-design.html'>الجرافيك ديزاين</a></nav></div></footer>
+<script src='site.js?v=4'></script>
 </body>
 </html>
